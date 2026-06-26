@@ -33,13 +33,15 @@ A collection of tools to help you learn AWS security.
 
 A collection of tools to help you understand more about your AWS environment.
 
-[CloudMapper](https://github.com/duo-labs/cloudmapper) - CloudMapper helps you analyze your Amazon Web Services (AWS) environments. 
+|[CloudMapper](https://github.com/duo-labs/cloudmapper) - CloudMapper helps you analyze your Amazon Web Services (AWS) environments. 
 
-[ScoutSuite](https://github.com/nccgroup/ScoutSuite) - Scout Suite is an open source multi-cloud security-auditing tool, which enables security posture assessment of cloud environments.
+|[ScoutSuite](https://github.com/nccgroup/ScoutSuite) - Scout Suite is an open source multi-cloud security-auditing tool, which enables security posture assessment of cloud environments.
 
-[Scout2](https://github.com/nccgroup/Scout2) (Archived) - Scout2 was a security tool that lets AWS administrators assess their environment's security posture. Replaced by ScoutSuite above.
+|[Scout2](https://github.com/nccgroup/Scout2) (Archived) - Scout2 was a security tool that lets AWS administrators assess their environment's security posture. Replaced by ScoutSuite above.
 
-[Security Monkey](https://github.com/Netflix/security_monkey) - Security Monkey monitors your AWS and GCP accounts for policy changes and alerts on insecure configurations. 
+|[Security Monkey](https://github.com/Netflix/security_monkey) - Security Monkey monitors your AWS and GCP accounts for policy changes and alerts on insecure configurations. 
+
+|[Shieldly](https://www.shieldly.io) - AI-powered IAM security analysis for AWS — catches privilege escalation, over-broad wildcards, and trust policy misconfigurations. Ships as web app (free no-signup demo), CLI, VS Code extension, GitHub Action, and CDK Guard construct. Free tier available.
 
 
 ## Security Testing Tools
